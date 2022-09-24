@@ -22,6 +22,7 @@ App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinit
 * custom fonts, icon, splash screen
 * header created with react-navigation
 
-![search_results](https://lh3.googleusercontent.com/d/1eEWZqAoARo4ayHxGugUOXzoQG7U9i0RR)
-![no_results](https://lh3.googleusercontent.com/d/1oBcL3uXCP-D5mY92BrPb8i4GCo7pbKVv)
-![details](https://lh3.googleusercontent.com/d/1XNRzrFvO43--PolsHSWpwhpXLCRsOwKE)
+<img src="https://lh3.googleusercontent.com/d/1eEWZqAoARo4ayHxGugUOXzoQG7U9i0RR" alt="search results" width="300">
+<img src="https://lh3.googleusercontent.com/d/1XNRzrFvO43--PolsHSWpwhpXLCRsOwKE" alt="details" width="300">
+<img src="https://lh3.googleusercontent.com/d/1oBcL3uXCP-D5mY92BrPb8i4GCo7pbKVv" alt="no results" width="300">
+
